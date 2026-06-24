@@ -1,65 +1,149 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+    {/* HERO SECTION */}
+      <section className="bg-black text-white min-h-screen flex items-center">
+        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+          {/* LEFT CONTENT */}
+          <div>
+            <p className="text-blue-400 font-semibold mb-4">
+              Modern Digital Agency
+            </p>
+
+            <h1 className="text-5xl lg:text-7xl font-bold leading-tight mb-6">
+              Build Stunning <span className="text-blue-500">Next.js</span> Websites
+            </h1>
+
+            <p className="text-gray-400 text-lg mb-8">
+              Create fast, modern, and scalable websites using
+              Next.js and Tailwind CSS with beautiful UI design.
+            </p>
+
+            <div className="flex gap-4">
+              <button className="bg-blue-600 hover:bg-blue-700 transition px-6 py-3 rounded-xl font-semibold">
+                Get Started
+              </button>
+
+              <button className="border border-gray-600 hover:border-white transition px-6 py-3 rounded-xl font-semibold">
+                Learn More
+              </button>
+            </div>
+          </div>
+
+          {/* RIGHT IMAGE */}
+          <div className="relative">
+            <div className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-3xl p-1">
+              <div className="bg-zinc-900 rounded-3xl p-10">
+                <img
+                  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                  alt="Hero"
+                  className="rounded-2xl"
+                />
+              </div>
+            </div>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
+      </section>
+
+      {/* ABOUT SECTION */}
+      <section className="bg-white py-24">
+        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+
+          <div>
+            <img
+              src="https://images.unsplash.com/photo-1551434678-e076c223a692"
+              alt="About"
+              className="rounded-3xl shadow-2xl"
             />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+          </div>
+
+          <div>
+            <p className="text-blue-600 font-semibold mb-3">
+              ABOUT US
+            </p>
+
+            <h2 className="text-4xl font-bold mb-6 text-gray-900">
+              We Create Modern Digital Experiences
+            </h2>
+
+            <p className="text-gray-600 mb-6 leading-8">
+              We help startups and businesses create visually
+              stunning websites and scalable web applications
+              using modern technologies like Next.js, React,
+              and Tailwind CSS.
+            </p>
+
+            <button   className="bg-black text-white px-6 py-3 rounded-xl hover:bg-gray-800 transition">
+              <a href="/about">Read More</a>
+            </button>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      {/* SERVICES SECTION */}
+      <section className="bg-gray-100 py-24">
+        <div className="max-w-7xl mx-auto px-6">
+
+          <div className="text-center mb-16">
+            <p className="text-blue-600 font-semibold mb-3">
+              SERVICES
+            </p>
+
+            <h2 className="text-5xl font-bold text-gray-900">
+              What We Offer
+            </h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            {/* CARD 1 */}
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition">
+              <div className="text-5xl mb-5">🚀</div>
+
+              <h3 className="text-2xl font-bold mb-4 text-gray-900">
+                Web Development
+              </h3>
+
+              <p className="text-gray-600 leading-7">
+                High-performance websites built with Next.js
+                and modern frontend technologies.
+              </p>
+            </div>
+
+            {/* CARD 2 */}
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition">
+              <div className="text-5xl mb-5">🎨</div>
+
+              <h3 className="text-2xl font-bold mb-4 text-gray-900">
+                UI/UX Design
+              </h3>
+
+              <p className="text-gray-600 leading-7">
+                Beautiful and user-friendly designs focused
+                on modern user experiences.
+              </p>
+            </div>
+
+            {/* CARD 3 */}
+            <div className="bg-white p-8 rounded-3xl shadow-lg hover:-translate-y-2 transition">
+              <div className="text-5xl mb-5">⚡</div>
+
+              <h3 className="text-2xl font-bold mb-4 text-gray-900">
+                Performance Optimization
+              </h3>
+
+              <p className="text-gray-600 leading-7">
+                Speed optimization and SEO improvements for
+                better rankings and conversions.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      
+    </>
   );
 }
